@@ -6,6 +6,30 @@
 .home-actions a { justify-content:center; min-height:48px; padding:12px 10px; text-align:center; }
 .home-actions svg { flex-shrink:0; }
 @media(max-width:380px) { .home-actions .home-booking { gap:7px; font-size:14px; letter-spacing:0; } }
+/* Pages des villes voisines : deux réservations directes, même style et petite flèche. */
+.home-actions .regional-booking-links {
+  grid-column:1 / -1;
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:12px;
+  min-width:0;
+}
+.home-actions .regional-booking-links .home-booking {
+  grid-column:auto;
+  display:flex;
+  flex-direction:column;
+  gap:5px;
+  min-width:0;
+  min-height:82px;
+  padding:10px 6px;
+  font-size:clamp(12px,3.2vw,15px);
+  line-height:1.25;
+  white-space:normal;
+}
+.regional-booking-links .booking-label { display:block; font:inherit; }
+.regional-booking-links .booking-mark { display:inline-flex; align-items:center; gap:7px; }
+.regional-booking-links .booking-mark img { width:64px; height:auto; flex-shrink:0; }
+@media(max-width:380px) { .home-actions .regional-booking-links .home-booking { gap:5px; font-size:12px; letter-spacing:normal; } }
 
 
 .annex-site .annex-intro,.annex-site .annex-local-copy { max-width:900px; }
