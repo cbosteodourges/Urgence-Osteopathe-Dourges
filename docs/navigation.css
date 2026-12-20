@@ -40,3 +40,15 @@ section { scroll-margin-top:20px; }
 .local-steps { list-style:decimal; padding-left:24px; color:#e6dac9; line-height:1.75; }
 .local-steps li { padding:6px 0; }
 @media(max-width:700px) { .local-grid, .route-grid { grid-template-columns:1fr; } .local-page { padding-top:24px; } .local-card, .route-card { padding:20px; } }
+
+/* Preserve la definition native de la photo de consultation. */
+img[src="images/consultation-570.webp"] {
+  display: block;
+  max-width: 572px; /* 570 px et deux bordures de 1 px */
+  height: auto;
+  margin-inline: auto;
+}
+/* Sur les petites largeurs de la vue a deux colonnes, decaler le cartouche. */
+@media (min-width: 1024px) and (max-width: 1100px) {
+  .hero-photo-desktop .absolute { bottom: -2rem; }
+}
